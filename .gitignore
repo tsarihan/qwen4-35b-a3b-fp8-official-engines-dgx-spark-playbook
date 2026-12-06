@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+out-*/
+eval-*/
+*.log
+!results/*.log
+glm-5.3-flash-fp4-local-1m-2x-dgx-spark-playbook/

@@ -1,0 +1,10 @@
+# LiteLLM proxy route. Replace SPARK_HOST with the Spark's address.
+# All three serve scripts expose the same model name on :8888, so the route does not change with the engine.
+model_list:
+  - model_name: "qwen4"
+    litellm_params:
+      model: "openai/Qwen4-35B-A3B"
+      api_base: "http://SPARK_HOST:8888/v1"
+      api_key: "local"
+      max_input_tokens: 1048576    # 262144 for serve-llamacpp.sh MODE=chat|batch; keep SGLang prompts <= ~245K
+      request_timeout: 14400

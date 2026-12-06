@@ -1,0 +1,10 @@
+{
+ "model": "Qwen4-35B-A3B",
+ "ttft": null,
+ "out_tokens": 0,
+ "prompt_tokens": null,
+ "content": "",
+ "reasoning": "",
+ "error": "URLError(ConnectionRefusedError(111, 'Connection refused'))",
+ "end": 0.0132293701171875
+}

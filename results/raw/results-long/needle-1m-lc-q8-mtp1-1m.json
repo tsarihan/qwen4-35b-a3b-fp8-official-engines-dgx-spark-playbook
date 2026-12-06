@@ -1,0 +1,30 @@
+{
+ "model": "Qwen4-35B-A3B",
+ "prompt_tokens": 1043900,
+ "rows": [
+  {
+   "pass": "1-cold",
+   "prompt_tokens": 1043922,
+   "ttft_s": 1660.5080649852753,
+   "total_s": 1664.8992218971252,
+   "prefill_tps": 628.6762600031437,
+   "needleA_3pct": true,
+   "needleB_96pct": true,
+   "completion_tokens": 125,
+   "answer_tail": "VERMILION-OTTER-4471\nCOBALT-HERON-9038",
+   "error": null
+  },
+  {
+   "pass": "2-cached",
+   "prompt_tokens": 1043922,
+   "ttft_s": 0.49248695373535156,
+   "total_s": 4.861992597579956,
+   "prefill_tps": 2119694.7291338276,
+   "needleA_3pct": true,
+   "needleB_96pct": true,
+   "completion_tokens": 125,
+   "answer_tail": "VERMILION-OTTER-4471\nCOBALT-HERON-9038",
+   "error": null
+  }
+ ]
+}

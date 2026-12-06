@@ -1,0 +1,18 @@
+Qwen4-35B-A3B on one DGX Spark (GB10): official-engine comparison playbook
+Copyright (c) 2026 Tom Sarihan, Desnet AI LLC
+
+Licensed under the Apache License, Version 2.0.
+
+This work is measured on, and builds on, the following third-party projects.
+All trademarks, container images and model weights remain the property of their respective owners.
+
+  Qwen4-35B-A3B / -FP8                 Qwen (Alibaba), Apache-2.0
+  Qwen4-35B-A3B-GGUF                   ggml-org (automatic conversion of Qwen/Qwen4-35B-A3B)
+  vLLM                                 the vLLM project, Apache-2.0
+  SGLang                               the SGLang project (LMSYS), Apache-2.0
+  llama.cpp                            ggml-org and contributors, MIT
+  TensorRT-LLM                         NVIDIA, Apache-2.0
+  Community tuning (credited in README): tonyd2wild, LowKey88, Classmethod, allsmartllm, smfworks
+  1M needle document                   tsarihan/glm-5.3-flash-fp4-local-1m-2x-dgx-spark-playbook
+
+No model weights or container images are redistributed in this repository. Scripts and results only.
